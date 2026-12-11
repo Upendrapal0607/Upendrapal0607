@@ -92,9 +92,25 @@ A comprehensive HR platform for employee management, attendance tracking, leave 
 
 ## 📊 GitHub Stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=upendrapal0607&show_icons=true&locale=en&layout=compact" alt="upendrapal0607" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=upendrapal0607&show_icons=true&locale=en" alt="upendrapal0607" /></p>
+<p>
+  <img
+    align="left"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=upendrapal0607&show_icons=true&locale=en&layout=compact"
+    alt="upendrapal0607"
+  />
+</p>
+
+
+
+<p>
+  <img
+    align="center"
+    src="https://github-stats-extended.vercel.app/api?username=upendrapal0607&show_icons=true&locale=en&theme=tokyonight"
+    alt="Upendra's GitHub Stats"
+  />
+</p>
+
 
 <p><img align="center" src="https://streak-stats.demolab.com/?user=upendrapal0607" alt="upendrapal0607" /></p>
 
